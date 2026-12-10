@@ -1,0 +1,22 @@
+{
+  "name": "queueless-queue-management-system",
+  "version": "1.0.0",
+  "description": "QueueLess - Real-Time Queue Management System",
+  "scripts": {
+    "start:backend": "cd backend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed:admin": "cd backend && npm run seed:admin",
+    "seed:data": "cd backend && npm run seed:data"
+  },
+  "keywords": [
+    "queueless",
+    "queue-management",
+    "realtime",
+    "socketio",
+    "react",
+    "express"
+  ],
+  "author": "Senior Full-Stack Team",
+  "license": "ISC"
+}

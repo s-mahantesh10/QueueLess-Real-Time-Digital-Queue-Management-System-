@@ -1,0 +1,41 @@
+{
+  "name": "queueless-backend",
+  "version": "1.0.0",
+  "description": "Backend API & Real-time Server for QueueLess Queue Management System",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed:admin": "node scripts/seedAdmin.js",
+    "seed:data": "node scripts/seedData.js"
+  },
+  "keywords": [
+    "queueless",
+    "queue-management",
+    "realtime",
+    "express",
+    "mongodb",
+    "socket.io"
+  ],
+  "author": "QueueLess Team",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.16",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
